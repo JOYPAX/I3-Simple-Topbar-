@@ -1,0 +1,9 @@
+@import "colors/colors.scss"
+@import "modules/modules.scss"
+
+
+.bar {
+    border-radius: 15px;
+    padding: 0px 20px 0px 10px;
+    background-color: $background;
+}

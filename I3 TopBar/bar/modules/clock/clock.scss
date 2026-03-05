@@ -1,0 +1,17 @@
+.clock {
+    color: $color3;
+    font-weight: 600;
+    font-family: Space Grotesk;
+    font-size: 19px;
+
+}
+
+.seconds trough {
+    background: transparentize($foreground, 0.95);
+    min-height: 5px;
+}
+
+.seconds highlight {
+    min-width: 50px;
+    border-radius: 10px;
+}

@@ -1,0 +1,25 @@
+(defpoll clock :interval "1s" "date +'%H:%M %P'")
+
+(defpoll seconds :interval "1s" "date +'%S'")
+
+(defwidget clock []
+    (box
+        :valign "center"
+        :halign "center"
+        :orientation "h"
+        :class "clock"
+        :space-evenly false
+        :spacing 5
+
+        (label :text {clock} :class "clock")
+    )
+)
+
+(defwidget seconds []
+    (progress :class "seconds"
+           :min 0
+           :max 59
+           :orientation "v"
+           :hexpand false
+            :value seconds)
+)

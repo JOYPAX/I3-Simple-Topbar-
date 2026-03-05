@@ -1,0 +1,2 @@
+(include "bar/modules/clock/clock.yuck")
+(include "bar/modules/workspaces/workspaces.yuck")

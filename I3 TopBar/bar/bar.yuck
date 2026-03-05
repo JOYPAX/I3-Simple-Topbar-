@@ -1,0 +1,30 @@
+(include "bar/modules/modules.yuck")
+
+(defwidget bar []
+    (box 
+        (box
+            (workspaces 
+                :active-workspace active-workspace
+                :focused-workspace focused-workspace
+                :urgent-workspace urgent-workspace)
+        )
+        
+        (box
+            :halign "end"
+            (clock)
+        )
+    )
+)
+
+(defwindow bar
+           :monitor 0
+           :geometry (geometry :x "0%"
+                               :y "7px"
+                               :width "50%"
+                               :height "50px"
+                               :anchor "top center")
+           :stacking "fg"
+           :reserve (struts :distance "40px" :side "top")
+           :windowtype "dock"
+           :wm-ignore true
+  (bar))

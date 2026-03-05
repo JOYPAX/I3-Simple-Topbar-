@@ -1,0 +1,48 @@
+* {
+    all: unset;
+}
+
+.workspaces {
+    margin: 0px 0px;
+    background-color: transparentize($color3, 0.9);
+    padding: 5px 8px;
+    border-radius: 12px;
+}
+
+.workspaces button {
+    font-family: Space Grotesk;
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.unactive-workspace {
+    margin: 5px 1px;
+    font-size: 0px;
+    color: transparent;
+    border-radius: 15px;
+    background-color: transparentize($color3, 0.75);
+    min-width: 15px;
+    min-height: 15px;
+}
+
+.active-workspace {
+    margin: 5px 1px;
+    font-size: 0px;
+    color: transparent;
+    border-radius: 15px;
+    background-color: transparentize($color3, 0.5);
+    min-width: 15px;
+    min-height: 15px;
+}
+
+.focused-workspace {
+    margin: 2px 2px;
+    border-radius: 20px;
+    min-height: 10px;
+    min-width: 70px;
+    color: transparentize($background, 0.75);
+    background-color: $color3;
+}
+
+.urgent-workspace {
+    background-color: DarkRed;
+}
